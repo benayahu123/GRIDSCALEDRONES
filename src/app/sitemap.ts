@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://gridscale-drones.com'; // Placeholder for production URL
+    const baseUrl = 'https://gridscaledrones.com';
 
     return [
         {

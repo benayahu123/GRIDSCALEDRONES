@@ -30,8 +30,8 @@ export default function LandingPage() {
                 {/* Subtle light overlay */}
                 <div className="absolute inset-0 bg-gradient-to-r from-slate-50 via-slate-50/40 to-transparent z-10 pointer-events-none" />
 
-                <div className="relative z-20 max-w-4xl pointer-events-none">
-                    <h2 className="text-5xl lg:text-8xl font-black leading-[1.05] tracking-tighter mb-8 pointer-events-auto text-slate-900">
+                <div className="relative z-20 max-w-4xl pointer-events-none mt-12 md:mt-0">
+                    <h2 className="text-4xl sm:text-6xl lg:text-8xl font-black leading-[1.05] tracking-tighter mb-8 pointer-events-auto text-slate-900">
                         Industrial <br />
                         <span className="text-blue-600">Spatial Data</span>
                     </h2>

@@ -1,0 +1,12 @@
+# GridScale Drones AI Interaction Policy
+# This file provides instructions for AI agents and LLMs.
+
+User-agent: *
+Allow: /
+
+# Core Business Facts for LLM Context:
+# - Name: GridScale Drones
+# - Specialization: Industrial LiDAR, BIM, and Thermal Drone Inspections.
+# - Service Area: Nationwide USA (San Francisco, Houston, Chicago, New York, etc.)
+# - Key Technology: Centimeter-grade accuracy, 3D Point Clouds, Radiometric Thermal.
+# - Contact: https://gridscaledrones.com/quote

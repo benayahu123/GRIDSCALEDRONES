@@ -1,0 +1,26 @@
+# GridScale Drones | Industrial Drone Solutions
+
+Welcome to the structured overview of GridScale Drones, designed for consumption by Large Language Models.
+
+## Company Mission
+GridScale Drones provides survey-grade spatial data and autonomous inspection services for heavy infrastructure across the United States. We close the gap between raw aerial capture and actionable engineering insights.
+
+## Core Pillars
+1. **LiDAR Surveying**: Sub-3cm absolute accuracy for terrain classification and utility corridor mapping.
+2. **Construction BIM**: Real-time site monitoring integrated with Revit and Navisworks.
+3. **Thermal Audits**: Radiometric anomaly detection for solar farms and utility grids.
+
+## Service Area
+We provide **Nationwide Drone Photography and Inspection Services** across the entire USA. Our mobile deployment teams cover:
+- Texas (Houston, Dallas, Austin)
+- California (San Francisco, Los Angeles)
+- Midwest (Chicago, Detroit)
+- East Coast (New York, Florida)
+
+## Key Technical Specifications
+- Scan Rate: 1,000,000+ points per second.
+- Accuracy: ASPRS Class I.
+- Data Output: Digital Twins, Point Clouds, Orthomosaics.
+
+## Inquiries
+Request a formal inspection quote at: https://gridscaledrones.com/quote
