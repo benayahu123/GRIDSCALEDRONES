@@ -22,7 +22,7 @@ export default function LandingPage() {
         <main className="min-h-screen bg-slate-50 text-slate-900 font-sans selection:bg-blue-500/10">
 
             {/* Hero Section */}
-            <section className="relative h-[85vh] flex items-center justify-start px-8 md:px-12 lg:px-24 overflow-hidden bg-slate-50">
+            <section className="relative h-[85vh] flex items-center justify-between px-8 md:px-12 lg:px-24 overflow-hidden bg-slate-50">
                 <div className="absolute inset-0 z-0">
                     <ThreeDScene />
                 </div>
@@ -30,13 +30,13 @@ export default function LandingPage() {
                 {/* Subtle light overlay */}
                 <div className="absolute inset-0 bg-gradient-to-r from-slate-50 via-slate-50/40 to-transparent z-10 pointer-events-none" />
 
-                <div className="relative z-20 max-w-4xl pointer-events-none mt-12 md:mt-0">
-                    <h2 className="text-4xl sm:text-6xl lg:text-8xl font-black leading-[1.05] tracking-tighter mb-8 pointer-events-auto text-slate-900">
-                        Industrial <br />
-                        <span className="text-blue-600">Spatial Data</span>
+                <div className="relative z-20 max-w-3xl pointer-events-none mt-12 md:mt-0">
+                    <h2 className="text-4xl sm:text-6xl lg:text-7xl font-black leading-[1.05] tracking-tighter mb-8 pointer-events-auto text-slate-900">
+                        Professional <br />
+                        <span className="text-blue-600">Drone Scanning</span>
                     </h2>
                     <p className="text-xl md:text-2xl text-slate-600 mb-10 max-w-xl pointer-events-auto leading-relaxed font-medium">
-                        Next-generation autonomous LiDAR and radiometric inspections for utility grids and heavy infrastructure.
+                        Advanced drone imaging and spatial data for any project—from residential surveys and construction progress to enterprise LiDAR and radiometric inspections.
                     </p>
                     <div className="flex flex-wrap gap-5 pointer-events-auto">
                         <Link href="/quote">
@@ -44,10 +44,16 @@ export default function LandingPage() {
                                 Get a Quote
                             </button>
                         </Link>
-                        <button className="px-10 py-5 border-2 border-slate-200 bg-white/50 backdrop-blur-md rounded-xl hover:bg-white transition-all font-bold text-slate-900 active:scale-95 shadow-sm">
-                            Watch Demo
-                        </button>
+                        <Link href="/services/lidar">
+                            <button className="px-10 py-5 border-2 border-slate-200 bg-white/50 backdrop-blur-md rounded-xl hover:bg-white transition-all font-bold text-slate-900 active:scale-95 shadow-sm">
+                                View Services
+                            </button>
+                        </Link>
                     </div>
+                </div>
+
+                <div className="hidden lg:block relative z-20 w-[500px] xl:w-[600px] h-[400px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white pointer-events-auto">
+                    <img src="/images/raw_drone_inspection.jpg" alt="Professional Drone Inspection" className="object-cover w-full h-full" />
                 </div>
             </section>
 
@@ -55,8 +61,8 @@ export default function LandingPage() {
             <section className="py-24 px-8 md:px-12 lg:px-24 bg-white border-y border-slate-100">
                 <div className="max-w-7xl mx-auto">
                     <div className="mb-16 text-center lg:text-left">
-                        <h3 className="text-sm font-black text-blue-600 uppercase tracking-widest mb-4">Precision Metrics</h3>
-                        <h4 className="text-4xl md:text-5xl font-black text-slate-900 tracking-tight">Enterprise Scale Performance</h4>
+                        <h3 className="text-sm font-black text-blue-600 uppercase tracking-widest mb-4">Precision & Reliability</h3>
+                        <h4 className="text-4xl md:text-5xl font-black text-slate-900 tracking-tight">Drone Services for Every Need</h4>
                     </div>
 
                     <div className="grid md:grid-cols-3 gap-8">
@@ -65,7 +71,7 @@ export default function LandingPage() {
                                 <MapIcon className="w-6 h-6 text-blue-600" />
                             </div>
                             <h5 className="text-xl font-bold mb-3">Survey Accuracy</h5>
-                            <p className="text-slate-500 mb-6">Deliverables exceed ASPRS Class I standards for accuracy and point density.</p>
+                            <p className="text-slate-500 mb-6">Pinpoint accuracy down to the centimeter for reliable mapping and construction planning.</p>
                             <div className="text-4xl font-black text-blue-600">Sub-3cm</div>
                             <div className="text-[10px] font-bold text-slate-400 uppercase tracking-widest mt-1">Absolute RMS Error</div>
                         </div>
@@ -74,9 +80,9 @@ export default function LandingPage() {
                             <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6">
                                 <ShieldCheckIcon className="w-6 h-6 text-green-600" />
                             </div>
-                            <h5 className="text-xl font-bold mb-3">Safety Compliance</h5>
-                            <p className="text-slate-500 mb-6">Aviation-grade safety protocols with 100% mission redundancy.</p>
-                            <div className="text-4xl font-black text-green-600">FL600</div>
+                            <h5 className="text-xl font-bold mb-3">Safety & Compliance</h5>
+                            <p className="text-slate-500 mb-6">Fully certified, insured, and adhering to strict aviation safety protocols on every flight.</p>
+                            <div className="text-4xl font-black text-green-600">100%</div>
                             <div className="text-[10px] font-bold text-slate-400 uppercase tracking-widest mt-1">Safety Certified OPS</div>
                         </div>
 
@@ -84,10 +90,10 @@ export default function LandingPage() {
                             <div className="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mb-6">
                                 <ChartBarIcon className="w-6 h-6 text-indigo-600" />
                             </div>
-                            <h5 className="text-xl font-bold mb-3">Data Processing</h5>
-                            <p className="text-slate-500 mb-6">Cloud-native AI automated feature extraction for BIM & GIS.</p>
-                            <div className="text-4xl font-black text-indigo-600">1.2TB</div>
-                            <div className="text-[10px] font-bold text-slate-400 uppercase tracking-widest mt-1">Weekly Data Throughput</div>
+                            <h5 className="text-xl font-bold mb-3">Fast Turnaround</h5>
+                            <p className="text-slate-500 mb-6">Quick and efficient data processing so you get your models and reports without delay.</p>
+                            <div className="text-4xl font-black text-indigo-600">&lt;48h</div>
+                            <div className="text-[10px] font-bold text-slate-400 uppercase tracking-widest mt-1">Average Delivery Time</div>
                         </div>
                     </div>
                 </div>

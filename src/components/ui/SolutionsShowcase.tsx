@@ -16,33 +16,36 @@ import {
 const solutions = [
     {
         id: 'grid',
-        title: 'Utility Grid Integrity',
+        title: 'Power Line & Utility Inspection',
         icon: BoltIcon,
-        problem: 'Vegetation encroachment & insulator fatigue leading to outages.',
-        solution: 'Automated 500kV corridor scanning with AI-driven anomaly detection.',
-        outcome: '98% reliable fault detection before failure.',
+        problem: 'Identifying overgrown plants and worn equipment before they cause power outages.',
+        solution: 'Automated 500kV corridor drone scanning to spot issues early and safely.',
+        outcome: 'Prevent outages and reduce manual inspection risks.',
         color: 'from-blue-500 to-indigo-600',
-        stats: { label: 'Detection Accuracy', value: '99.2%' }
+        stats: { label: 'Detection Accuracy', value: '99.2%' },
+        image: '/images/hero_thermal.jpg'
     },
     {
         id: 'bim',
-        title: 'BIM / AEC Compliance',
+        title: 'Construction & BIM Tracking',
         icon: HomeModernIcon,
-        problem: 'Site rework caused by as-built deviations from CAD design.',
-        solution: 'Daily high-res digital twin overlays within Revit/Navisworks.',
-        outcome: '25% reduction in project rework costs.',
+        problem: 'Site rework caused by as-built deviations from the original architectural design.',
+        solution: 'Daily high-resolution drone mapping to compare the site with your digital models.',
+        outcome: 'Catch construction deviations early and stay on schedule.',
         color: 'from-emerald-500 to-teal-600',
-        stats: { label: 'Deviation Check', value: '±2mm' }
+        stats: { label: 'Deviation Check', value: '±2mm' },
+        image: '/images/hero_construction.jpg'
     },
     {
         id: 'solar',
-        title: 'Solar ROI Audit',
+        title: 'Solar Farm Optimization',
         icon: SignalIcon,
-        problem: 'Micro-cracks and cell soiling reducing energy output.',
-        solution: 'Sub-pixel radiometric thermal mapping across GW-scale farms.',
-        outcome: '12% increase in annual energy yield.',
+        problem: 'Micro-cracks, faulty cells, and soiling reducing energy output.',
+        solution: 'Radiometric thermal drone imaging that scans large solar fields to find faulty panels fast.',
+        outcome: 'Boost energy output and maximize your ROI.',
         color: 'from-amber-500 to-orange-600',
-        stats: { label: 'Thermal Precision', value: '0.01°C' }
+        stats: { label: 'Thermal Precision', value: '0.01°C' },
+        image: '/images/hero_lidar.jpg'
     }
 ];
 
@@ -67,8 +70,8 @@ export default function SolutionsShowcase() {
                                 key={sol.id}
                                 onClick={() => setActiveSolution(sol)}
                                 className={`w-full text-left p-6 rounded-2xl border transition-all duration-300 flex items-center gap-5 group ${activeSolution.id === sol.id
-                                        ? 'bg-slate-900 border-slate-900 text-white shadow-xl scale-[1.02]'
-                                        : 'bg-white border-slate-100 text-slate-500 hover:border-slate-300'
+                                    ? 'bg-slate-900 border-slate-900 text-white shadow-xl scale-[1.02]'
+                                    : 'bg-white border-slate-100 text-slate-500 hover:border-slate-300'
                                     }`}
                             >
                                 <div className={`p-3 rounded-xl transition-colors ${activeSolution.id === sol.id ? 'bg-white/10 text-white' : 'bg-slate-50 text-slate-400 group-hover:text-blue-600'
@@ -93,9 +96,13 @@ export default function SolutionsShowcase() {
                             className="bg-slate-50 rounded-[2.5rem] p-8 md:p-12 border border-slate-200 min-h-[500px] flex flex-col justify-between"
                         >
                             <div>
-                                <div className={`inline-flex items-center gap-2 px-4 py-1 rounded-full text-[10px] font-black uppercase tracking-[0.2em] text-white bg-gradient-to-r ${activeSolution.color} mb-8 shadow-lg`}>
+                                <div className={`inline-flex items-center gap-2 px-4 py-1 rounded-full text-[10px] font-black uppercase tracking-[0.2em] text-white bg-gradient-to-r ${activeSolution.color} mb-6 shadow-lg`}>
                                     <CpuChipIcon className="w-4 h-4" />
                                     Active Solution Layer
+                                </div>
+
+                                <div className="w-full h-40 sm:h-48 md:h-56 mb-8 rounded-2xl overflow-hidden shadow-md">
+                                    <img src={activeSolution.image} alt={activeSolution.title} className="w-full h-full object-cover" />
                                 </div>
 
                                 <div className="space-y-10">
