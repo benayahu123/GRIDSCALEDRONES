@@ -93,7 +93,7 @@ export default function CompareSlider() {
                     className="absolute top-0 bottom-0 left-0 bg-cover bg-center bg-no-repeat"
                     style={{
                         width: containerRef.current?.offsetWidth ? `${containerRef.current.offsetWidth}px` : '1000px',
-                        backgroundImage: 'url(/images/digital_twin_point_cloud.jpg)',
+                        backgroundImage: 'url(/images/digital_twin_point_cloud.PNG)',
                     }}
                 >
                     <div className="absolute top-6 left-6 px-4 py-2 bg-blue-600 backdrop-blur text-white rounded-full font-bold text-sm border border-blue-400 shadow-lg">
